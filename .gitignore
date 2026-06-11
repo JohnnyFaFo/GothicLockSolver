@@ -1,0 +1,17 @@
+# PyInstaller cache (exe in repo root is included on purpose)
+build/
+dist/
+*.spec
+
+# User save file (created when the app runs)
+lock_state.json
+
+# Python cache (source is optional for users)
+__pycache__/
+*.pyc
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
